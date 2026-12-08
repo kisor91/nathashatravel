@@ -35,7 +35,7 @@
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Nathasha TRAVAL home">NATHASHA <span>TRAVEL</span></a>
     <nav class="nav-links" aria-label="Main navigation">
-      <a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a><a href="#Booking">Booking</a>
     </nav>
     <a class="nav-cta" href="tel:+94752862654">Call to Book</a>
   </div>
@@ -118,6 +118,70 @@
       </div>
     </div>
   </section>
+  
+<section class="Booking" id="Booking">
+<div class="wrap Booking-grid">
+
+<div>
+<div class="eyebrow highlight">Nathasha TRAVEL</div>
+<h2>Online <span class="highlight">Booking</span></h2>
+<p>Book your journey with Nathasha TRAVEL. Fill in your travel details and send your booking directly to our WhatsApp.</p>
+</div>
+
+<div class="promise">
+<form onsubmit="sendBooking(event)">
+
+<label>Customer Name</label>
+<input id="name" type="text" required placeholder="Your full name">
+
+<label>Mobile Number</label>
+<input id="phone" type="tel" required placeholder="Your mobile number">
+
+<label>Pickup Location</label>
+<input id="pickup" required placeholder="Pickup location">
+
+<label>Destination</label>
+<input id="destination" required placeholder="Destination">
+
+<label>Pickup Date</label>
+<input id="date" type="date" required>
+
+<label>Pickup Time</label>
+<input id="time" type="time" required>
+
+<label>Vehicle Type</label>
+<select id="vehicle" required>
+<option value="">Select Vehicle</option>
+<option>AC Van</option>
+<option>Non-AC Van</option>
+<option>Tuk Tuk</option>
+</select>
+
+<label>Number of Passengers</label>
+<input id="passengers" type="number" min="1" required>
+
+<label>Trip Type</label>
+<select id="trip" required>
+<option value="">Select Trip</option>
+<option>One Way</option>
+<option>Return Trip</option>
+<option>Full Day Hire</option>
+</select>
+
+<label>Additional Requirements</label>
+<textarea id="message" rows="4" placeholder="Additional details"></textarea>
+
+<button type="submit">
+BOOK NOW VIA WHATSAPP
+</button>
+
+</form>
+</div>
+
+</div>
+</section>
+
+  
 </main>
 
 <footer><div class="wrap">© <span id="year"></span> <strong>Nathasha TRAVEL</strong> · Safe Journey. Happy Memories.</div></footer>
